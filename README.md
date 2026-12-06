@@ -31,14 +31,14 @@
 ### 🍄 Latest iNat Finds
 <!-- inat-start -->
 <p align='center'>
-  <a href='https://www.inaturalist.org/observations/417578281' title='field and button mushrooms'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/769225842/medium.jpg' width='250' alt='field and button mushrooms' style='border-radius: 8px;' />
+  <a href='https://www.inaturalist.org/observations/418798340' title='Stubble Rosegill'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/771665301/medium.jpg' width='250' alt='Stubble Rosegill' style='border-radius: 8px;' />
   </a>
-  <a href='https://www.inaturalist.org/observations/417578135' title='Mulch Maids'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/769225425/medium.jpg' width='250' alt='Mulch Maids' style='border-radius: 8px;' />
+  <a href='https://www.inaturalist.org/observations/418798221' title='Cavaliers'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/771665041/medium.jpg' width='250' alt='Cavaliers' style='border-radius: 8px;' />
   </a>
-  <a href='https://www.inaturalist.org/observations/417577127' title='Porodaedalea'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/769224142/medium.jpg' width='250' alt='Porodaedalea' style='border-radius: 8px;' />
+  <a href='https://www.inaturalist.org/observations/418797532' title='Shaggy Mane'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/771663506/medium.jpg' width='250' alt='Shaggy Mane' style='border-radius: 8px;' />
   </a>
 </p>
 <!-- inat-end -->
