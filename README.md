@@ -31,14 +31,14 @@
 ### 🍄 Latest iNat Finds
 <!-- inat-start -->
 <p align='center'>
+  <a href='https://www.inaturalist.org/observations/419192783' title='milk thistle'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/772481844/medium.jpg' width='250' alt='milk thistle' style='border-radius: 8px;' />
+  </a>
   <a href='https://www.inaturalist.org/observations/418798340' title='Stubble Rosegill'>
     <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/771665301/medium.jpg' width='250' alt='Stubble Rosegill' style='border-radius: 8px;' />
   </a>
   <a href='https://www.inaturalist.org/observations/418798221' title='Cavaliers'>
     <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/771665041/medium.jpg' width='250' alt='Cavaliers' style='border-radius: 8px;' />
-  </a>
-  <a href='https://www.inaturalist.org/observations/418797532' title='Shaggy Mane'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/771663506/medium.jpg' width='250' alt='Shaggy Mane' style='border-radius: 8px;' />
   </a>
 </p>
 <!-- inat-end -->
