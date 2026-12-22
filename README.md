@@ -31,14 +31,14 @@
 ### 🍄 Latest iNat Finds
 <!-- inat-start -->
 <p align='center'>
-  <a href='https://www.inaturalist.org/observations/420434318' title='Desert Cottontail'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/775001691/medium.jpg' width='250' alt='Desert Cottontail' style='border-radius: 8px;' />
+  <a href='https://www.inaturalist.org/observations/421275675' title='Hygrocybe subsect. Hygrocybe'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/776732596/medium.jpg' width='250' alt='Hygrocybe subsect. Hygrocybe' style='border-radius: 8px;' />
   </a>
-  <a href='https://www.inaturalist.org/observations/419922474' title='western jack-o'-lantern'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/773976509/medium.jpg' width='250' alt='western jack-o'-lantern' style='border-radius: 8px;' />
+  <a href='https://www.inaturalist.org/observations/421275610' title='Webcaps'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/776732425/medium.jpg' width='250' alt='Webcaps' style='border-radius: 8px;' />
   </a>
-  <a href='https://www.inaturalist.org/observations/419922422' title='Blewit'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/773976345/medium.jpg' width='250' alt='Blewit' style='border-radius: 8px;' />
+  <a href='https://www.inaturalist.org/observations/421275585' title='Pinkgills'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/776732345/medium.jpg' width='250' alt='Pinkgills' style='border-radius: 8px;' />
   </a>
 </p>
 <!-- inat-end -->
