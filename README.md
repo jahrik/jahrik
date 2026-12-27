@@ -31,14 +31,14 @@
 ### 🍄 Latest iNat Finds
 <!-- inat-start -->
 <p align='center'>
+  <a href='https://www.inaturalist.org/observations/421999575' title='Oyster Mushrooms'>
+    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/778221270/medium.jpg' width='250' alt='Oyster Mushrooms' style='border-radius: 8px;' />
+  </a>
   <a href='https://www.inaturalist.org/observations/421414547' title='Woodwaxes'>
     <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/777021474/medium.jpg' width='250' alt='Woodwaxes' style='border-radius: 8px;' />
   </a>
   <a href='https://www.inaturalist.org/observations/421414478' title='western jack-o'-lantern'>
     <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/777021321/medium.jpg' width='250' alt='western jack-o'-lantern' style='border-radius: 8px;' />
-  </a>
-  <a href='https://www.inaturalist.org/observations/421414394' title='hairy curtain crust'>
-    <img src='https://inaturalist-open-data.s3.amazonaws.com/photos/777021083/medium.jpg' width='250' alt='hairy curtain crust' style='border-radius: 8px;' />
   </a>
 </p>
 <!-- inat-end -->
